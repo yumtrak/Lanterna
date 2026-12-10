@@ -22,6 +22,22 @@ Projeto Final do curso: **React + Vite** (frontend) + **Spring Boot 4 + Java 21*
    ```
 
 2. **Criar o banco de dados** (uma vez)
+
+   **Opção A — Script automático (recomendado):**
+   ```bash
+   # PowerShell (Windows)
+   .\scripts\setup-db.ps1
+   # ou, se tiver senha do root:
+   .\scripts\setup-db.ps1 -RootPassword "sua_senha_root"
+
+   # bash (Linux/Mac/Git Bash)
+   ./scripts/setup-db.sh
+   # ou, se tiver senha do root:
+   ./scripts/setup-db.sh -r "sua_senha_root"
+   ```
+   > O script cria o banco `lanterna`, o usuário `lanterna` e **mostra a senha gerada** — copie e cole no `.env` como `DB_PASSWORD`.
+
+   **Opção B — Manual (SQL):**
    ```sql
    CREATE DATABASE lanterna CHARACTER SET utf8mb4 COLLATE utf8mb4_0900_ai_ci;
    CREATE USER 'lanterna'@'localhost' IDENTIFIED BY 'sua_senha_aqui';
