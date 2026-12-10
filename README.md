@@ -5,15 +5,6 @@ Projeto Final do curso: **React + Vite** (frontend) + **Spring Boot 4 + Java 21*
 
 ---
 
-## Sobre o projeto
-
-O Lanterna resolve a falta de acesso fácil a clássicos da literatura brasileira em domínio público.
-Alinhado ao **ODS 4 (Educação de Qualidade)**, oferece leitura gratuita, sem anúncios, com interface acessível.
-Público: estudantes, professores e leitores em geral.
-Impacto: 12 obras de Machado de Assis, José de Alencar, Raul Pompeia e outros, prontas para ler no navegador.
-
----
-
 ## Pré-requisitos
 
 - **Java 21** (testado com Temurin 21.0.12)
