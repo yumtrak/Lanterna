@@ -151,7 +151,11 @@ async function main() {
   const cfg = JSON.parse(await readFile(path.join(AQUI, 'catalogo.config.json'), 'utf8'));
   const require = createRequire(import.meta.url);
   let detectar = null;
-  try { detectar = require(path.join(RAIZ, 'legado/leitor-capitulos.js')).detectarCapitulos; } catch { /* relatório sem capítulos */ }
+  try {
+    detectar = require(path.join(RAIZ, 'legado/leitor-capitulos.js')).detectarCapitulos;
+  } catch {
+    console.log('Aviso: detecção de capítulos (legado/leitor-capitulos.js) não disponível. Rode "npm install" na raiz do projeto antigo ou use --baixar para obter licença completa.');
+  }
 
   await mkdir(SAIDA_SQL, { recursive: true });
   await writeFile(path.join(SAIDA_SQL, 'R__00_autores_categorias.sql'), sqlAutoresCategorias(cfg), 'utf8');
