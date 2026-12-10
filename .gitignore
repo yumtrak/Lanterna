@@ -1,0 +1,45 @@
+# Segredos e configuração local — NUNCA no Git
+.env
+.claude/
+*.local.json
+
+# Dependências e builds
+node_modules/
+dist/
+backend/target/
+*.log
+
+# Caches pesados do legado (os textos oficiais ficam em catalogo/)
+legado/cache/
+legado/cache/traducao/
+
+# Editor / sistema
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Textos brutos baixados pelo importador (podem ser regenerados)
+tools/importador/cache/
+
+*.zip
+relatorio-*.txt
+
+# Documentos de trabalho / apresentação / handoff — NÃO versionar
+ANALISE_ENTREGA.md
+APRESENTACAO_LANTERNA_SLIDES.md
+HANDOFF-LANTERNA-2.md
+RELATORIO_ALTERACOES.md
+tutorial-lanterna.*
+tutorial-styles.css
+generate-pdf.mjs
+graphify-out/
+backend/test-*.txt
+tools/importador/candidatos-brasileiros.json
+tools/importador/clean-invalid-books.sql
+tools/importador/discover-ids.mjs
+tools/importador/drop-db.mjs
+tools/importador/qa-check.mjs
+tools/importador/test-*.mjs
+tools/importador/package*.json
+tools/verificar-*.ps1

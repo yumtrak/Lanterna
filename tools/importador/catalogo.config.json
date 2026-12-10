@@ -1,0 +1,79 @@
+{
+  "categorias": [
+    { "slug": "realismo", "name": "Realismo" },
+    { "slug": "romantismo", "name": "Romantismo" },
+    { "slug": "naturalismo", "name": "Naturalismo" },
+    { "slug": "arcadismo", "name": "Arcadismo" },
+    { "slug": "colonial", "name": "Período Colonial" }
+  ],
+  "autores": [
+    {
+      "slug": "machado-de-assis",
+      "name": "Machado de Assis",
+      "birthYear": 1839,
+      "deathYear": 1908,
+      "birthplace": "Rio de Janeiro (RJ)",
+      "bio": "Escritor carioca, fundador e primeiro presidente da Academia Brasileira de Letras. Autor de romances como Memórias Póstumas de Brás Cubas, Quincas Borba, Dom Casmurro, Esaú e Jacó, Memorial de Ayres, além de contos e crônicas. É considerado o maior nome da literatura brasileira.",
+      "wikipediaUrl": "https://pt.wikipedia.org/wiki/Machado_de_Assis"
+    },
+    {
+      "slug": "jose-de-alencar",
+      "name": "José de Alencar",
+      "birthYear": 1829,
+      "deathYear": 1877,
+      "birthplace": "Messejana, Fortaleza (CE)",
+      "bio": "Romancista e político cearense. Escreveu romances indianistas, como Iracema e O Guarani, além de romances urbanos e regionais (Senhora, Lucíola, Diva, O Gaúcho, etc.), e teve papel central na formação do romance romântico brasileiro.",
+      "wikipediaUrl": "https://pt.wikipedia.org/wiki/Jos%C3%A9_de_Alencar"
+    },
+    {
+      "slug": "aluisio-azevedo",
+      "name": "Aluísio Azevedo",
+      "birthYear": 1857,
+      "deathYear": 1913,
+      "birthplace": "São Luís (MA)",
+      "bio": "Romancista maranhense, principal nome do Naturalismo brasileiro. Escreveu O Mulato, O Cortiço, Casa de Pensão. Foi também jornalista e atuou na carreira diplomática.",
+      "wikipediaUrl": "https://pt.wikipedia.org/wiki/Alu%C3%ADsio_Azevedo"
+    },
+    {
+      "slug": "jose-de-anchieta",
+      "name": "José de Anchieta",
+      "birthYear": 1534,
+      "deathYear": 1597,
+      "birthplace": "São Cristóvão de La Laguna, Ilhas Canárias (Espanha)",
+      "bio": "Missionário jesuíta espanhol, considerado o 'Apóstolo do Brasil'. Escreveu poesia, teatro e cartas em português, tupi e latim. Fundou São Paulo e foi fundamental na catequese e colonização. Principal nome do período colonial brasileiro.",
+      "wikipediaUrl": "https://pt.wikipedia.org/wiki/Jos%C3%A9_de_Anchieta"
+    },
+    {
+      "slug": "tomas-antonio-gonzaga",
+      "name": "Tomás Antônio Gonzaga",
+      "birthYear": 1744,
+      "deathYear": 1810,
+      "birthplace": "Porto (Portugal)",
+      "bio": "Poeta luso-brasileiro, principal nome do Arcadismo no Brasil. Escreveu 'Marília de Dirceu' sob pseudônimo Dirceu. Participou da Inconfidência Mineira, foi preso e deportado para Moçambique, onde morreu.",
+      "wikipediaUrl": "https://pt.wikipedia.org/wiki/Tom%C3%A1s_Ant%C3%B4nio_Gonzaga"
+    },
+    {
+      "slug": "basilio-da-gama",
+      "name": "Basílio da Gama",
+      "birthYear": 1740,
+      "deathYear": 1795,
+      "birthplace": "São José do Rio das Mortes, MG (então Capitania de Minas Gerais)",
+      "bio": "Poeta mineiro, principal nome do Arcadismo brasileiro ao lado de Gonzaga. Escreveu o poema épico 'O Uraguai' (1769), que narra a Guerra Guaranítica. Foi jesuíta, expulso com a ordem, viveu na Itália e voltou ao Brasil.",
+      "wikipediaUrl": "https://pt.wikipedia.org/wiki/Bas%C3%ADlio_da_Gama"
+    }
+  ],
+  "livros": [
+    { "slug": "dom-casmurro", "title": "Dom Casmurro", "year": 1899, "gutenbergIds": [55752], "autor": "machado-de-assis", "categoria": "realismo", "sinopse": "Bento Santiago, o 'Dom Casmurro', narra sua vida e o ciúme que o consumiu: a suspeita de que sua esposa Capitu o traiu com seu melhor amigo, Escobar. Um dos maiores romances da literatura brasileira, onde a dúvida e a memória constroem uma narrativa genial sobre a impossibilidade de conhecer o outro." },
+    { "slug": "memorias-postumas-de-bras-cubas", "title": "Memórias Póstumas de Brás Cubas", "year": 1881, "gutenbergIds": [54829], "autor": "machado-de-assis", "categoria": "realismo", "sinopse": "Brás Cubas, um defunto autor, conta suas memórias do além-túmulo com ironia e pessimismo. Romance inovador que quebra convenções narrativas, expõe a futilidade da elite carioca do Segundo Reinado e antecipa o modernismo com seu estilo fragmentado e metalinguístico." },
+    { "slug": "quincas-borba", "title": "Quincas Borba", "year": 1891, "gutenbergIds": [55682], "autor": "machado-de-assis", "categoria": "realismo", "sinopse": "Rubião, um homem simples que herda a fortuna do filósofo Quincas Borba, muda-se para o Rio de Janeiro e cai nas garras de aproveitadores. Através da teoria do 'Humanitismo', Machado expõe a hipocrisia social e a fragilidade da natureza humana com humor ácido." },
+    { "slug": "esau-e-jaco", "title": "Esaú e Jacó", "year": 1904, "gutenbergIds": [56737], "autor": "machado-de-assis", "categoria": "realismo", "sinopse": "Os gêmeos Pedro e Paulo, opostos em tudo, simbolizam as dualidades do Brasil: monarquista vs republicano, tradição vs modernidade. A mãe Natividade e o conselheiro Aires observam o destino dos filhos numa narrativa que mistura política, filosofia e ironia." },
+    { "slug": "papeis-avulsos", "title": "Papéis Avulsos", "year": 1882, "gutenbergIds": [57001], "autor": "machado-de-assis", "categoria": "realismo", "sinopse": "Coletânea de contos e crônicas que reúne alguns dos melhores textos curtos de Machado: 'A Igreja do Diabo', 'O Espelho', 'Teoria do Medalhão', 'O Enfermeiro'. Mostra a maestria do autor no formato breve, com ironia, filosofia e crítica social." },
+    { "slug": "memorial-de-ayres", "title": "Memorial de Ayres", "year": 1908, "gutenbergIds": [55797], "autor": "machado-de-assis", "categoria": "realismo", "sinopse": "Último romance de Machado, o conselheiro Aires, viúvo e idoso, observa com ternura e ironia os amores juvenis de Fidélia e Tristão. Um livro sobre a velhice, a memória e a delicadeza dos sentimentos, escrito com a sabedoria de quem se despede da vida." },
+    { "slug": "ya-ya-garcia", "title": "Yayá Garcia", "year": 1878, "gutenbergIds": [67780], "autor": "machado-de-assis", "categoria": "realismo", "sinopse": "Primeiro romance de Machado, ainda romântico, conta a história de Yayá, órfã rica cortejada por dois pretendentes: o sério Luís Garcia e o volúvel Jorge. Um retrato da sociedade carioca do século XIX e dos jogos do casamento e da fortuna." },
+    { "slug": "iracema", "title": "Iracema", "year": 1865, "gutenbergIds": [67740], "autor": "jose-de-alencar", "categoria": "romantismo", "sinopse": "Lenda fundadora do Ceará: o amor impossível entre Iracema, a 'virgem dos lábios de mel', tabajara, e Martim, o guerreiro português. Romance indianista que mistura poesia, mitologia tupi e alegoria da colonização, escrito em prosa lírica e musical." },
+    { "slug": "o-guarani", "title": "O Guarani", "year": 1857, "gutenbergIds": [67724, 67725], "autor": "jose-de-alencar", "categoria": "romantismo", "sinopse": "Peri, o 'bugre' nobre, salva Cecília e o pai dela, D. Antônio de Mariz, nas matas do Brasil colonial. Aventura, romance e idealização do índio como herói nacional. Considerado o primeiro grande romance brasileiro, fundou o gênero indianista." },
+    { "slug": "como-e-porque-sou-romancista", "title": "Como e Porque Sou Romancista", "year": 1893, "gutenbergIds": [29040], "autor": "jose-de-alencar", "categoria": "romantismo", "sinopse": "Ensaio autobiográfico onde Alencar reflete sobre sua vocação literária, o ofício de romancista no Brasil, a recepção de suas obras e a formação de uma literatura nacional. Testemunho único de um dos fundadores do romance brasileiro." },
+    { "slug": "o-cortico", "title": "O Cortiço", "year": 1890, "gutenbergIds": [69187], "autor": "aluisio-azevedo", "categoria": "naturalismo", "sinopse": "No cortiço de João Romão, a promiscuidade, a miséria e a luta pela sobrevivência revelam as leis da hereditariedade e do meio. Romance naturalista que expõe a realidade brutal da urbanização brasileira, com personagens marcados pelo determinismo biológico e social." },
+    { "slug": "carta-da-companhia", "title": "Carta da Companhia de Jesus / Poema da Virgem", "year": 1555, "gutenbergIds": [7384], "autor": "jose-de-anchieta", "categoria": "colonial", "sinopse": "Poema devocional de Anchieta em louvor à Virgem Maria, escrito em português arcaico. Um dos primeiros textos literários produzidos no Brasil, mistura catequese, poesia e a visão de mundo do missionário jesuíta no período colonial." }
+  ]
+}

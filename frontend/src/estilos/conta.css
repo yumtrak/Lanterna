@@ -1,0 +1,87 @@
+/* Telas de conta (entrar, cadastro, esqueci/redefinir senha, minha conta). Usa as variáveis do style.css. */
+.pagina-conta { position: relative; z-index: 1; display: flex; justify-content: center; padding: 120px 18px 64px; }
+.cartao-conta { width: 100%; max-width: 440px; padding: 30px 28px; border: 1px solid var(--borda); border-radius: 20px; background: rgba(10, 18, 48, 0.86); backdrop-filter: blur(6px); box-shadow: 0 20px 60px rgba(0, 0, 0, 0.45); }
+.cartao-conta.largo { max-width: 640px; }
+.cartao-conta h1 { margin: 0 0 6px; font-family: var(--fonte-titulo); font-size: 30px; font-weight: 600; color: var(--luz); }
+.cartao-conta h2 { margin: 0 0 12px; font-family: var(--fonte-titulo); font-size: 20px; font-weight: 600; }
+.cartao-conta .sub { margin: 0 0 18px; color: var(--texto-suave); font-size: 15px; line-height: 1.5; }
+
+.campo { display: flex; flex-direction: column; gap: 6px; margin-bottom: 16px; }
+.campo label { font-size: 14px; color: var(--texto-suave); }
+.campo small { color: var(--texto-suave); font-size: 13px; }
+.campo input { width: 100%; padding: 12px 14px; border: 1px solid var(--borda); border-radius: 12px; background: rgba(6, 10, 28, 0.7); color: var(--texto); font: inherit; font-size: 16px; }
+.campo input:focus { outline: 2px solid var(--luz); outline-offset: 1px; }
+.campo-senha { display: flex; gap: 8px; }
+.campo-senha input { flex: 1; min-width: 0; }
+.ver-senha { padding: 0 14px; border: 1px solid var(--borda); border-radius: 12px; background: transparent; color: var(--texto-suave); font: inherit; font-size: 14px; cursor: pointer; }
+.ver-senha:hover { color: var(--texto); }
+.campo-check { display: flex; align-items: flex-start; gap: 10px; margin: 4px 0 18px; font-size: 15px; line-height: 1.4; }
+.campo-check input { width: 20px; height: 20px; margin-top: 1px; accent-color: var(--luz); }
+
+.botao-principal, .botao-secundario, .botao-perigo { padding: 12px 24px; border-radius: 999px; font: inherit; font-size: 15px; font-weight: 600; cursor: pointer; transition: box-shadow 0.2s, transform 0.15s; }
+.botao-principal { width: 100%; border: 0; background: var(--luz); color: #1a1204; }
+.botao-principal:hover:not(:disabled) { box-shadow: 0 0 24px rgba(243, 185, 104, 0.45); }
+.botao-secundario { border: 1px solid var(--borda); background: transparent; color: var(--texto); }
+.botao-perigo { border: 1px solid #e0707a; background: transparent; color: #ff9aa2; }
+.botao-perigo:hover:not(:disabled) { background: rgba(224, 112, 122, 0.15); }
+.cartao-conta button:disabled { opacity: 0.6; cursor: wait; }
+
+.aviso-erro, .aviso-ok { margin: 0 0 14px; padding: 10px 14px; border-radius: 10px; font-size: 14px; line-height: 1.45; }
+.aviso-erro { border: 1px solid rgba(224, 112, 122, 0.55); background: rgba(224, 112, 122, 0.12); color: #ffb3b9; }
+.aviso-ok { border: 1px solid rgba(243, 185, 104, 0.5); background: var(--luz-suave); color: var(--texto); }
+.links-conta { margin: 14px 0 0; text-align: center; font-size: 14px; color: var(--texto-suave); }
+.links-conta a, .cartao-conta a { color: var(--luz); }
+
+.secao-conta { margin-top: 26px; padding-top: 22px; border-top: 1px solid var(--borda); }
+.secao-conta:first-of-type { margin-top: 8px; padding-top: 0; border-top: 0; }
+.secao-conta .botao-principal { width: auto; }
+.secao-conta.perigo h2 { color: #ff9aa2; }
+.acoes-linha { display: flex; flex-wrap: wrap; gap: 10px; }
+
+/* "Sair" no cabeçalho: botão com cara de link */
+.link-sair { padding: 0; border: 0; background: none; color: inherit; font: inherit; cursor: pointer; opacity: 0.85; }
+.link-sair:hover { opacity: 1; text-decoration: underline; }
+
+@media (max-width: 520px) { .cartao-conta { padding: 24px 18px; } .pagina-conta { padding-top: 104px; } }
+
+/* ---------- Estantes e marcadores (Fase 7b) ---------- */
+.topo .menu { flex-wrap: wrap; justify-content: center; }
+.lista-simples { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+.item-lista { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: 12px; padding: 14px 16px; border: 1px solid var(--borda); border-radius: 14px; background: rgba(6, 10, 28, 0.45); }
+.item-lista > form { width: 100%; }
+.item-lista-texto { display: grid; gap: 2px; min-width: 0; }
+.item-lista-texto small { color: var(--texto-suave); }
+.item-lista-texto .sub { margin: 4px 0 0; }
+.acoes-linha .botao-secundario, .acoes-linha .botao-perigo, .acoes-linha .botao-principal { padding: 9px 18px; font-size: 14px; width: auto; }
+.como-link { display: inline-block; text-decoration: none; }
+.botao-estante { padding: 6px 12px; border: 1px dashed var(--borda); border-radius: 999px; background: transparent; color: var(--texto-suave); font: inherit; font-size: 13px; cursor: pointer; white-space: nowrap; }
+.botao-estante:hover { color: var(--luz); border-color: var(--luz); }
+.linha-form { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0; }
+.linha-form input { flex: 1; min-width: 160px; padding: 10px 12px; border: 1px solid var(--borda); border-radius: 12px; background: rgba(6, 10, 28, 0.7); color: var(--texto); font: inherit; }
+.campo textarea { width: 100%; padding: 12px 14px; border: 1px solid var(--borda); border-radius: 12px; background: rgba(6, 10, 28, 0.7); color: var(--texto); font: inherit; font-size: 16px; resize: vertical; }
+.dialogo-fundo { position: fixed; inset: 0; z-index: 50; display: grid; place-items: center; padding: 18px; background: rgba(2, 4, 14, 0.7); }
+.dialogo { width: 100%; max-width: 420px; max-height: 88vh; overflow: auto; padding: 24px 22px; border: 1px solid var(--borda); border-radius: 18px; background: var(--noite-800, #0a1230); color: var(--texto); }
+.dialogo h2 { margin: 0 0 4px; font-family: var(--fonte-titulo); font-size: 22px; }
+.dialogo .sub { margin: 0 0 14px; color: var(--texto-suave); }
+.dialogo .campo-check { margin: 6px 0; }
+.dialogo .acoes-linha { margin-top: 14px; }
+
+/* ---------- Resenhas, página do livro e página do projeto (Fase 8b) ---------- */
+.estrelas { color: var(--luz); letter-spacing: 2px; font-size: 18px; }
+.nota-media { margin: 0 0 10px; display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.bloco-livro { display: grid; grid-template-columns: 150px 1fr; gap: 22px; align-items: start; margin-bottom: 8px; }
+.bloco-livro .capa { width: 100%; }
+@media (max-width: 520px) { .bloco-livro { grid-template-columns: 1fr; } .bloco-livro .capa { max-width: 170px; } }
+.subtitulo-secao { margin: 18px 0 10px; font-family: var(--fonte-titulo); font-size: 17px; font-weight: 600; color: var(--texto); }
+.resenha { display: grid; gap: 6px; padding: 14px 16px; margin-bottom: 12px; border: 1px solid var(--borda); border-radius: 14px; background: rgba(6, 10, 28, 0.45); }
+.resenha header { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+.resenha-texto { margin: 0; line-height: 1.55; white-space: pre-wrap; overflow-wrap: anywhere; }
+.resenha small { color: var(--texto-suave); }
+.escolher-nota { display: flex; flex-wrap: wrap; gap: 6px 14px; margin: 0 0 14px; padding: 0; border: 0; }
+.escolher-nota legend { margin-bottom: 6px; padding: 0; font-size: 14px; color: var(--texto-suave); }
+.escolher-nota label { display: inline-flex; align-items: center; gap: 6px; font-size: 14px; cursor: pointer; }
+.escolher-nota input { accent-color: var(--luz); }
+.form-resenha { margin-bottom: 8px; }
+.bloco-resenha { display: grid; }
+.lista-pontos { margin: 0 0 12px; padding-left: 20px; display: grid; gap: 8px; line-height: 1.55; }
+.cartao-conta p { line-height: 1.55; }

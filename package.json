@@ -1,0 +1,28 @@
+{
+  "name": "lanterna-fase1",
+  "version": "1.0.0",
+  "description": "Biblioteca online de **clássicos em domínio público, em português**, com leitor próprio. Projeto Final do curso: **React** (frontend) + **Java/Spring Boot** (API) + **MySQL** (banco).",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yumtrak/Lanterna.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/yumtrak/Lanterna/issues"
+  },
+  "homepage": "https://github.com/yumtrak/Lanterna#readme",
+  "devDependencies": {
+    "marked": "^18.2.1",
+    "puppeteer": "^25.18.1"
+  }
+}
